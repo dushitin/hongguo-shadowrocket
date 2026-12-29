@@ -1,0 +1,45 @@
+#!name=红果短剧去广告 · 含插播补丁
+#!desc=25 条域名规则，含 4 条插播补丁。只需启用这一份，无需证书或 HTTPS 解密。
+#!category=去广告
+
+# 安装说明（可以连同注释一起全选复制）
+# 1. 小火箭 → 配置 → 模块 → 新建模块，粘贴全文后保存并启用。
+# 2. 如已装过红果合并版和单独的插播补丁，请停用旧版，避免重复。
+# 3. 首页 → 全局路由 → 配置。断开后重新连接小火箭，从后台划掉红果再打开。
+# 4. 如遇正片加载异常，停用本模块后重连。规则也会影响其他 App 对相同域名的请求。
+#
+# 2026-12-30  本地合并版，保留原 21 条规则并追加 4 条精确域名规则。
+# 上游 https://github.com/alanbulan/hongguo-shadowrocket/tree/a0e2811820e4e82c7a6379816a09ef339c1b0271
+# 参考 https://github.com/shanyucode/shadowrocket-modules/commit/846cac3d9023c9f4467525215c63d1411b5f188d
+# SPDX-License-Identifier: GPL-3.0-only
+# https://www.gnu.org/licenses/gpl-3.0.txt
+
+[Rule]
+# 原模块
+DOMAIN-KEYWORD,-ad.qznovelvod.com,REJECT
+DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT
+DOMAIN-KEYWORD,pangolin,REJECT
+DOMAIN,zlink.ugsdk.cn,REJECT
+DOMAIN,ads3-normal-lf.zijieapi.com,REJECT,extended-matching
+DOMAIN,ads3-normal.zijieapi.com,REJECT,extended-matching
+DOMAIN,ads5-normal-lf.zijieapi.com,REJECT,extended-matching
+DOMAIN,ads5-normal.zijieapi.com,REJECT,extended-matching
+DOMAIN,api-access.pangolin-sdk-toutiao-b.com,REJECT,extended-matching
+DOMAIN,api-access.pangolin-sdk-toutiao.com,REJECT,extended-matching
+DOMAIN,api-access.pangolin-sdk-toutiao1.com,REJECT,extended-matching
+DOMAIN,api-access.pangolin-sdk-toutiao2.com,REJECT,extended-matching
+DOMAIN,api-access.pangolin-sdk-toutiao3.com,REJECT,extended-matching
+DOMAIN,api-access.pangolin-sdk-toutiao4.com,REJECT,extended-matching
+DOMAIN,api-access.pangolin-sdk-toutiao5.com,REJECT,extended-matching
+DOMAIN,gromore.pangolin-sdk-toutiao.com,REJECT,extended-matching
+DOMAIN,lf3-ad-union-sdk.pglstatp-toutiao.com,REJECT,extended-matching
+DOMAIN,lf6-ad-union-sdk.pglstatp-toutiao.com,REJECT,extended-matching
+DOMAIN,p3-ad-sign.byteimg.com,REJECT,extended-matching
+DOMAIN,p6-ad-sign.byteimg.com,REJECT,extended-matching
+DOMAIN,p9-ad-sign.byteimg.com,REJECT,extended-matching
+
+# 插播补丁
+DOMAIN,ads3-normal-hl.zijieapi.com,REJECT
+DOMAIN,ads3-normal-lq.zijieapi.com,REJECT
+DOMAIN,ads5-normal-hl.zijieapi.com,REJECT
+DOMAIN,ads5-normal-lq.zijieapi.com,REJECT
